@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# A search's own files: your CV, your answers and what JobScrapper records.
+.jobscrapper/
+.aihawk/
+jobscrapper.yaml
+aihawk.yaml
+cv.md
+answers.yaml
+.env
+credentials.json
+token.json
+gmail_token.json
+logs/
